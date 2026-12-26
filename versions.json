@@ -1,15 +1,15 @@
 {
   "qinglv": {
-    "versionCode": 6,
-    "versionName": "2.0.1",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.0.1.apk",
+    "versionCode": 7,
+    "versionName": "2.1.0",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.1.0.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 1347753,
-    "sha256": "5bf1ca37d1b871152591c7e1267aeea8735fc371bcf91f2ec5faf2d0af1feceb",
+    "sizeBytes": 1364133,
+    "sha256": "48a4a9324d50173b9951c6d5e7972797abb8f7923fd668344a6a14df18bd53b4",
     "releaseNotes": [
-      "切换为独立固定 Release 正式签名（签名指纹永久固定，后续版本无缝覆盖升级）",
-      "开启 R8 代码混淆与资源极致瘦身：安装包从 16.1 MB 压缩至 1.3 MB，下载秒完",
-      "首次从旧 Debug 版升级前，请先在设置里「导出备份」，卸载旧版后再安装本正式版并恢复数据"
+      "新增完整「我的」页面：支持头像与昵称编辑、个人体态概览、主题/单位快捷切换、健康目标、定时提醒、本地备份与版本检查",
+      "移除首页右上角「律」字徽章，替换为 8 款系统默认图标头像（嫩芽/晨光/星月/轻跑/活力/能量/舒展/萌宠），点击直达「我的」",
+      "保持固定 Release 正式签名与 R8 极致瘦身（仅 1.30 MB），可从 v2.0.1 无缝覆盖升级"
     ]
   },
   "foxmart": {
