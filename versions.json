@@ -1,0 +1,28 @@
+{
+  "qinglv": {
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-1.2.0.apk",
+    "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
+    "sizeBytes": 16691324,
+    "sha256": "bdbf37c472773df9f939222c744782b233c5180dc7885496628cda0816b0a1fc",
+    "releaseNotes": [
+      "新增应用内检查更新（启动静默检查 + 设置页手动检查）",
+      "支持应用内直下直装、实时进度条、SHA-256 校验与未知来源安装权限引导",
+      "包含 v1.1.0 全部功能：悬浮胶囊底栏、kg/斤全局切换、体重微调、编辑撤销与 JSON 备份"
+    ]
+  },
+  "foxmart": {
+    "versionCode": 192,
+    "versionName": "1.9.2",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/FoxMart-1.9.2.apk",
+    "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
+    "sizeBytes": 690052,
+    "sha256": "c388e581c302d790a997b80138192b7fd8b6137f74473d890293e5750c50f382",
+    "releaseNotes": [
+      "修复切换应用返回后页面偶发白屏的问题（同步 WebView 生命周期 + 自动唤醒重绘）",
+      "新增渲染进程被系统回收后的自动恢复兜底",
+      "包含 1.9.1 快捷方式新图标及 window.FoxMartApp 全部能力"
+    ]
+  }
+}
