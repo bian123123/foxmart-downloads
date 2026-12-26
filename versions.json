@@ -1,17 +1,15 @@
 {
   "qinglv": {
-    "versionCode": 5,
-    "versionName": "2.0.0",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.0.0.apk",
+    "versionCode": 6,
+    "versionName": "2.0.1",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.0.1.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 16920796,
-    "sha256": "664757ff4f9a2c772acfdbee658fb245ae3ba0f8b669d965c42c38840971aa87",
+    "sizeBytes": 1347753,
+    "sha256": "5bf1ca37d1b871152591c7e1267aeea8735fc371bcf91f2ec5faf2d0af1feceb",
     "releaseNotes": [
-      "全新柔和深暮夜间模式（支持跟随系统 / 浅色 / 深色）与 3 步首次使用引导",
-      "彻底重构所有弹窗为无边框柔灰输入框与弹性胶囊，全局新增触感微震动、等宽滚动数字与列表动画",
-      "内置 100+ 常见中式食物离线热量库（支持搜索、份量倍率、常吃收藏）与早/午/晚/加餐分餐折叠",
-      "新增自定义跟练计划倒计时（含组间休息、圆环进度、提示音与震动）及本地定时健康提醒通知",
-      "新增睡眠/体脂/腰围/状态标签记录、手势滑动查看体重曲线与目标参考线、近 7 天周报柱状图"
+      "切换为独立固定 Release 正式签名（签名指纹永久固定，后续版本无缝覆盖升级）",
+      "开启 R8 代码混淆与资源极致瘦身：安装包从 16.1 MB 压缩至 1.3 MB，下载秒完",
+      "首次从旧 Debug 版升级前，请先在设置里「导出备份」，卸载旧版后再安装本正式版并恢复数据"
     ]
   },
   "foxmart": {
