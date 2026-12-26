@@ -1,15 +1,15 @@
 {
   "qinglv": {
-    "versionCode": 3,
-    "versionName": "1.2.0",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-1.2.0.apk",
+    "versionCode": 4,
+    "versionName": "1.3.0",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-1.3.0.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 16691324,
-    "sha256": "bdbf37c472773df9f939222c744782b233c5180dc7885496628cda0816b0a1fc",
+    "sizeBytes": 16707712,
+    "sha256": "3eb2a17ee5bb7bcb8a3bb04beddbb4f4706112d248db8230cff99d0894df8c46",
     "releaseNotes": [
-      "新增应用内检查更新（启动静默检查 + 设置页手动检查）",
-      "支持应用内直下直装、实时进度条、SHA-256 校验与未知来源安装权限引导",
-      "包含 v1.1.0 全部功能：悬浮胶囊底栏、kg/斤全局切换、体重微调、编辑撤销与 JSON 备份"
+      "全新高斯模糊柔和氛围背景，全面去除卡片灰阴影改为轻盈极细描边",
+      "重写悬浮胶囊底栏：弹簧滑动指示器彻底消除点击灰色闪动",
+      "全局接入弹性按压微动效、平滑页面切换与进度条弹簧动画"
     ]
   },
   "foxmart": {
