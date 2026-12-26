@@ -1,15 +1,15 @@
 {
   "qinglv": {
-    "versionCode": 7,
-    "versionName": "2.1.0",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.1.0.apk",
+    "versionCode": 8,
+    "versionName": "2.2.0",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.0.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 1364133,
-    "sha256": "48a4a9324d50173b9951c6d5e7972797abb8f7923fd668344a6a14df18bd53b4",
+    "sizeBytes": 2422153,
+    "sha256": "c3521c6a838a2bb9788f676555b23d6764d52ab3b772aa72833cd5258956db20",
     "releaseNotes": [
-      "新增完整「我的」页面：支持头像与昵称编辑、个人体态概览、主题/单位快捷切换、健康目标、定时提醒、本地备份与版本检查",
-      "移除首页右上角「律」字徽章，替换为 8 款系统默认图标头像（嫩芽/晨光/星月/轻跑/活力/能量/舒展/萌宠），点击直达「我的」",
-      "保持固定 Release 正式签名与 R8 极致瘦身（仅 1.30 MB），可从 v2.0.1 无缝覆盖升级"
+      "全新悬浮胶囊底部导航栏：实时 GPU 高斯模糊毛玻璃背景，未激活仅图标、激活时弹性展开并在图标右侧滑入文字，且全页面支持左右跟手滑动切换 Tab",
+      "「我的」新增二级「设置」页面：支持全局开启/关闭触感震动反馈（统一覆盖按钮、图表滑动与运动跟练），集中收纳主题、单位、隐私锁、提醒与备份",
+      "移除各页面顶部英文小标题，界面更纯净；同时合入桌面小组件、加密备份与快照恢复、隐私锁、自定义食物/常用餐及后台跟练计时服务"
     ]
   },
   "foxmart": {
