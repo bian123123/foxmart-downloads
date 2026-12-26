@@ -1,15 +1,15 @@
 {
   "qinglv": {
-    "versionCode": 8,
-    "versionName": "2.2.0",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.0.apk",
+    "versionCode": 9,
+    "versionName": "2.2.1",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.1.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2422153,
-    "sha256": "c3521c6a838a2bb9788f676555b23d6764d52ab3b772aa72833cd5258956db20",
+    "sizeBytes": 2381920,
+    "sha256": "3efdf39f69a5d475f1d61b599909a0244f2e724fee5253328ecc03c43a63bd14",
     "releaseNotes": [
-      "全新悬浮胶囊底部导航栏：实时 GPU 高斯模糊毛玻璃背景，未激活仅图标、激活时弹性展开并在图标右侧滑入文字，且全页面支持左右跟手滑动切换 Tab",
-      "「我的」新增二级「设置」页面：支持全局开启/关闭触感震动反馈（统一覆盖按钮、图表滑动与运动跟练），集中收纳主题、单位、隐私锁、提醒与备份",
-      "移除各页面顶部英文小标题，界面更纯净；同时合入桌面小组件、加密备份与快照恢复、隐私锁、自定义食物/常用餐及后台跟练计时服务"
+      "液态毛玻璃底部 Tab Bar 全面升级：深李子紫跟手滑块 + 浅绿/纯白图标文字、28dp 通透高斯模糊、单一进度防抖展开，并全局彻底去除所有灰色点击水波纹与按压变暗",
+      "轻提示（Snackbar）高对比度改版：深浅色自适应高对比悬浮胶囊条 + 状态圆点 + 醒目撤销胶囊按钮，清晰易读",
+      "全应用 UI 统一：所有原生弹窗与硬框输入框替换为轻律圆润弹窗与 SoftInputField，新增自定义弹性开关 SoftSwitch，首页 Health Connect 未连接态瘦身，精简健康目标弹窗并补全列表平滑动画"
     ]
   },
   "foxmart": {
