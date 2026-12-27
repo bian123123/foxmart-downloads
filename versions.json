@@ -1,16 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 11,
-    "versionName": "2.2.3",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.3.apk",
+    "versionCode": 12,
+    "versionName": "2.2.4",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.4.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2200302,
-    "sha256": "8c4ed846a505ac42f4adef8cef15114bc985d4d2fc39b7590142f53f67bd8fb2",
+    "sizeBytes": 2216670,
+    "sha256": "a3956da3319fc61e2977a9570e3969da1a2e6a672538f2e1e75686822388e2be",
     "releaseNotes": [
-      "接入 DeepSeek AI 饮食热量估算：设置页支持配置本地 API Key（不进备份），饮食页支持自然语言智能估算热量与三大营养素",
-      "底部胶囊 TabBar 升级为可自由拖动滑块：跟手拖拽、刻度震动、边缘橡皮筋回弹与柔和 smoothstep 切换动画",
-      "首页精简与日历增强：移除头像/目标按钮/设备健康数据卡片，优化通知图标配色，修复今日圆形选中态并支持周/月视图左右滑动切换",
-      "运动页升级：强化头部与模式按钮边界，新增单色矢量动作图示与双行排版，补充跟练分段总进度条与每日目标进度"
+      "feat(ui): frosted white tabbar, AI image estimation & unified buttons, diet date switcher & meal breakdown redesign (v2.2.4)"
     ]
   },
   "foxmart": {
