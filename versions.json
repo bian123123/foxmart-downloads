@@ -1,13 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 12,
-    "versionName": "2.2.4",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.4.apk",
+    "versionCode": 13,
+    "versionName": "2.2.5",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.5.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2216670,
-    "sha256": "a3956da3319fc61e2977a9570e3969da1a2e6a672538f2e1e75686822388e2be",
+    "sizeBytes": 2233061,
+    "sha256": "72493191a641fe91e3d953888f93d7e40fe6459e0dd0280ea7d4e3e05e72180b",
     "releaseNotes": [
-      "feat(ui): frosted white tabbar, AI image estimation & unified buttons, diet date switcher & meal breakdown redesign (v2.2.4)"
+      "chore: prepare QingLv 2.2.5 signed APK (versionCode 13)"
     ]
   },
   "foxmart": {
