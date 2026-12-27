@@ -7,7 +7,10 @@
     "sizeBytes": 2282741,
     "sha256": "844cf45268d41460cb30726fe08bcd83ae99f2f4825f4933696b87d4cd535a8a",
     "releaseNotes": [
-      "feat(ui): body profile, AI assistant settings, segmented control, diet date capsule & smooth toast (v2.2.7)"
+      "新增设置「AI 辅助设置」：支持自定义多供应商/多模型、默认模型切换、每日调用次数与 Token/超时/图片尺寸上限",
+      "完善身体档案：支持设置性别、出生年份与日常活动量，自动推算 BMR/TDEE、推荐热量及分性别体脂/腰围参考",
+      "封装全局统一分段器，统一设置页外观主题与全局体重单位布局，并收口冗余单位切换入口",
+      "优化运动页切换防闪烁、饮食页右上角胶囊日期切换器、AI 估算标题以及底部轻提示弹性居中样式"
     ]
   },
   "foxmart": {
