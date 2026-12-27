@@ -1,13 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 13,
-    "versionName": "2.2.5",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.5.apk",
+    "versionCode": 14,
+    "versionName": "2.2.6",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.6.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2233061,
-    "sha256": "72493191a641fe91e3d953888f93d7e40fe6459e0dd0280ea7d4e3e05e72180b",
+    "sizeBytes": 2249435,
+    "sha256": "17e83b4bc2b77dd44e29b1b8b7d0e9f495c5e64e79b13096bad864508749fc9c",
     "releaseNotes": [
-      "chore: prepare QingLv 2.2.5 signed APK (versionCode 13)"
+      "feat(workout): redesign WorkoutScreen, fix DeepSeek vision empty response, add 0.25dp TabBar border (v2.2.6)"
     ]
   },
   "foxmart": {
