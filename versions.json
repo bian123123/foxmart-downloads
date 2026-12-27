@@ -1,13 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 14,
-    "versionName": "2.2.6",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.6.apk",
+    "versionCode": 15,
+    "versionName": "2.2.7",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.7.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2249435,
-    "sha256": "17e83b4bc2b77dd44e29b1b8b7d0e9f495c5e64e79b13096bad864508749fc9c",
+    "sizeBytes": 2282741,
+    "sha256": "844cf45268d41460cb30726fe08bcd83ae99f2f4825f4933696b87d4cd535a8a",
     "releaseNotes": [
-      "feat(workout): redesign WorkoutScreen, fix DeepSeek vision empty response, add 0.25dp TabBar border (v2.2.6)"
+      "feat(ui): body profile, AI assistant settings, segmented control, diet date capsule & smooth toast (v2.2.7)"
     ]
   },
   "foxmart": {
