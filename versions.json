@@ -1,16 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 15,
-    "versionName": "2.2.7",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.7.apk",
+    "versionCode": 16,
+    "versionName": "2.2.8",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.8.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2282741,
-    "sha256": "844cf45268d41460cb30726fe08bcd83ae99f2f4825f4933696b87d4cd535a8a",
+    "sizeBytes": 2299146,
+    "sha256": "f6ba6274bad689247e43f808e0084a72ec5b78d5c6017dfb174ad23a1b517a96",
     "releaseNotes": [
-      "新增设置「AI 辅助设置」：支持自定义多供应商/多模型、默认模型切换、每日调用次数与 Token/超时/图片尺寸上限",
-      "完善身体档案：支持设置性别、出生年份与日常活动量，自动推算 BMR/TDEE、推荐热量及分性别体脂/腰围参考",
-      "封装全局统一分段器，统一设置页外观主题与全局体重单位布局，并收口冗余单位切换入口",
-      "优化运动页切换防闪烁、饮食页右上角胶囊日期切换器、AI 估算标题以及底部轻提示弹性居中样式"
+      "feat(ui): filled tabbar icons, Today header & bento stats redesign, global water drink animation (v2.2.8)"
     ]
   },
   "foxmart": {
