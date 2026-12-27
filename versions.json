@@ -7,7 +7,10 @@
     "sizeBytes": 2299146,
     "sha256": "f6ba6274bad689247e43f808e0084a72ec5b78d5c6017dfb174ad23a1b517a96",
     "releaseNotes": [
-      "feat(ui): filled tabbar icons, Today header & bento stats redesign, global water drink animation (v2.2.8)"
+      "新增全局喝水弹窗动画：接入 Konfetti 物理粒子水花 + 60fps 双层水波玻璃杯，在任意页面喝水均可触发",
+      "首页改版：顶部日期原地切换、回今天改为纯文字按钮、移除右上角通知铃铛",
+      "重做首页三宫格数据卡片（运动记录 / 饮水打卡 / 连续打卡），配色与图标层级更清晰",
+      "底部 TabBar 全部图标统一为实心圆角样式"
     ]
   },
   "foxmart": {
