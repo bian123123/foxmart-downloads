@@ -1,15 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 18,
-    "versionName": "2.3.0",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.0.apk",
+    "versionCode": 19,
+    "versionName": "2.3.1",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.1.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2414088,
-    "sha256": "e95fc18b5a24583d8b34252189af1d7be16b20a29d4c76bc54e83136e0e28049",
+    "sizeBytes": 2430467,
+    "sha256": "e4a74c931e5c855b0c58097bb46afb6b840aa261003ca28d506fa75b73b363a3",
     "releaseNotes": [
-      "全新沉浸式跟练播放器，运动计时与动作引导体验升级",
-      "优化运动动作清单、个人主页与成就庆祝动效",
-      "全面拆分重构数据仓库与页面组件结构，提升稳定性"
+      "feat: global AI quick-log, custom guided exercises, expanded presets & compact home avatar (v2.3.1)"
     ]
   },
   "foxmart": {
