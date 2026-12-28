@@ -1,14 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 22,
-    "versionName": "2.3.4",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.4.apk",
+    "versionCode": 23,
+    "versionName": "2.3.5",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.5.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2463227,
-    "sha256": "72bc185ccfd073aeba00a8dad4bba250a22ada687f7893624e6e9f50e77a3f84",
+    "sizeBytes": 2463237,
+    "sha256": "24c7ebc0c16da886586abdabf767d884eabf4b81e0599a44bcaa3e9282159f88",
     "releaseNotes": [
-      "重设计「我的」页顶部个人信息卡片：去除深灰紫重底色，改用轻盈通透的紫绿柔光渐变卡片与白透磨砂指标条",
-      "完整保留累计统计、本周概览与功能菜单 3 个白色卡片，内含新增的「身体档案」与「我的里程碑」入口"
+      "style(profile,settings): inset list dividers and polish grouping & interactions (v2.3.5)"
     ]
   },
   "foxmart": {
