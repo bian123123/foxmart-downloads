@@ -7,7 +7,8 @@
     "sizeBytes": 2430468,
     "sha256": "18f8f65274ab4a06e551ecdf6babe662eb640b54d60e43cc06059f39204cda90",
     "releaseNotes": [
-      "feat(ui): split bottom tab bar into frosted tab capsule and circular AI button (v2.3.2)"
+      "底部导航栏升级为左右双胶囊：左侧保留毛玻璃 5 Tab 滑块胶囊，右侧独立圆形毛玻璃 AI 速记按钮",
+      "包含 v2.3.1 全部能力：AI 全局速记、自定义跟练动作、18 项内置动作库与首页紧凑头像"
     ]
   },
   "foxmart": {
