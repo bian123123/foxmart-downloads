@@ -1,15 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 23,
-    "versionName": "2.3.5",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.5.apk",
+    "versionCode": 24,
+    "versionName": "2.3.6",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.6.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2463237,
-    "sha256": "24c7ebc0c16da886586abdabf767d884eabf4b81e0599a44bcaa3e9282159f88",
+    "sizeBytes": 2463222,
+    "sha256": "1345af4f00031bc99bb084f6e14910030156bcbfd8d78a715a9dc20ba9acbace",
     "releaseNotes": [
-      "「我的」与「设置」列表分割线统一内缩对齐文字起点，不再穿过左侧图标下方，视觉更干净利落",
-      "「设置」页拆分为「偏好体验」「智能与安全」「数据与备份」清晰分组，错开相邻图标配色并补齐文本防溢出保护",
-      "「我的」页顶部个人信息卡的「身高/目标体重/BMI」磨砂条支持直接点进身体档案，并统一二级页返回按钮样式"
+      "feat(profile): centered passport hero card, refined stats layout, cardified dossier/milestones & settings update badge (v2.3.6)"
     ]
   },
   "foxmart": {
