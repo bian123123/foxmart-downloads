@@ -7,7 +7,9 @@
     "sizeBytes": 2463230,
     "sha256": "7909ef507579ea3a5c508860ceda86e6845d728e21a98271c79c100af63aec42",
     "releaseNotes": [
-      "feat(profile): de-cardify Profile screen and add Body Dossier & Milestones (v2.3.3)"
+      "「我的」页面全新去卡片化改版：去除多余灰底卡片与胶囊框，保留顶部深紫 Hero 卡片作为唯一视觉锚点，界面更清爽通透",
+      "新增「身体档案」二级页：展示起点与现状对比、BMI 中国成人区间刻度条、BMR/TDEE 代谢基线与体脂腰围参考",
+      "新增「我的里程碑」二级页：内置 14 项成就徽章墙（坚持打卡/运动积累/体重突破/全面记录）与自动生成的高光大事记时间轴"
     ]
   },
   "foxmart": {
