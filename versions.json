@@ -1,15 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 19,
-    "versionName": "2.3.1",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.1.apk",
+    "versionCode": 20,
+    "versionName": "2.3.2",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.2.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2430467,
-    "sha256": "e4a74c931e5c855b0c58097bb46afb6b840aa261003ca28d506fa75b73b363a3",
+    "sizeBytes": 2430468,
+    "sha256": "18f8f65274ab4a06e551ecdf6babe662eb640b54d60e43cc06059f39204cda90",
     "releaseNotes": [
-      "新增全局「AI 速记」悬浮入口：一句话自动拆解饮食、运动、体重与饮水并估算热量，勾选后一键确认记录",
-      "运动动作清单支持「+ 自定义」新增、编辑与删除个人动作，并将内置动作库扩充至 18 个",
-      "首页右上角头像尺寸调小优化，整体比例更精致协调"
+      "feat(ui): split bottom tab bar into frosted tab capsule and circular AI button (v2.3.2)"
     ]
   },
   "foxmart": {
