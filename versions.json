@@ -1,14 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 17,
-    "versionName": "2.2.9",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.2.9.apk",
+    "versionCode": 18,
+    "versionName": "2.3.0",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.0.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2332182,
-    "sha256": "4414dcef9224fcb69c527b6efa6cf67d259012d2164f81fb6c318b9e97245bb6",
+    "sizeBytes": 2414088,
+    "sha256": "e95fc18b5a24583d8b34252189af1d7be16b20a29d4c76bc54e83136e0e28049",
     "releaseNotes": [
-      "全新侧颜角色喝水动画，去除白色背景框，弹窗呈现更通透自然",
-      "拆分并重构今日页、饮食页与 AI 设置页组件结构，补充多组单元测试"
+      "chore(release): bump version to v2.3.0 (versionCode 18)"
     ]
   },
   "foxmart": {
