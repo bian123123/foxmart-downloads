@@ -1,15 +1,13 @@
 {
   "qinglv": {
-    "versionCode": 24,
-    "versionName": "2.3.6",
-    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.6.apk",
+    "versionCode": 25,
+    "versionName": "2.3.7",
+    "apkUrl": "https://bian123123.github.io/foxmart-downloads/QingLv-2.3.7.apk",
     "downloadPageUrl": "https://bian123123.github.io/foxmart-downloads/",
-    "sizeBytes": 2463222,
-    "sha256": "1345af4f00031bc99bb084f6e14910030156bcbfd8d78a715a9dc20ba9acbace",
+    "sizeBytes": 2479626,
+    "sha256": "407c059e933571bb5b93f42fafc6ffa82de6bb6ce14950ced0509fa8e9a4258c",
     "releaseNotes": [
-      "「我的」页顶部个人信息卡重设计为居中健康名片风：居中大头像 + 昵称 + 陪伴天数，底部保留「身高 / 目标体重 / BMI」三栏快捷指标",
-      "优化「累计统计」与「近 7 天打卡及目标进度」数据卡片排版，左图右数更紧凑，进度层次更清晰",
-      "「身体档案」与「我的里程碑」全面升级为统一卡片风格，「设置」行显示当前版本号并在检测到新版本时提示「有新版本可用」"
+      "feat: fix AI meal estimate layout, add multi-image Global AI Quick Log & WebDAV cloud sync (v2.3.7)"
     ]
   },
   "foxmart": {
