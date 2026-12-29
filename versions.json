@@ -7,7 +7,9 @@
     "sizeBytes": 2479626,
     "sha256": "407c059e933571bb5b93f42fafc6ffa82de6bb6ce14950ced0509fa8e9a4258c",
     "releaseNotes": [
-      "feat: fix AI meal estimate layout, add multi-image Global AI Quick Log & WebDAV cloud sync (v2.3.7)"
+      "新增 WebDAV 私有云同步（设置 → 数据与备份）：支持坚果云一键配置与局域网/公网 NAS，支持自定义同步路径隔离不同用户及可选 AES-256 端到端加密",
+      "AI 全局速记新增多图上传识别（最多 4 张）：支持餐食照片、体重秤、运动截图与营养成分表多选识别与逐张预览移除",
+      "修复饮食页面 AI 估算完成后结果卡片与底部操作按钮重叠错乱的问题"
     ]
   },
   "foxmart": {
